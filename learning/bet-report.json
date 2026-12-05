@@ -865,23 +865,23 @@
     }
   },
   "model_vs_market": {
-    "n": 128,
-    "model_log_loss": 0.6752771133623515,
-    "market_log_loss": 0.6720714994467866,
-    "log_loss_diff": 0.003205613915564956,
-    "log_loss_diff_se": 0.012515019713324289,
-    "model_accuracy": 0.5703125,
-    "market_accuracy": 0.5859375,
+    "n": 130,
+    "model_log_loss": 0.6712872267296448,
+    "market_log_loss": 0.6695625336756609,
+    "log_loss_diff": 0.0017246930539839378,
+    "log_loss_diff_se": 0.012421336768553237,
+    "model_accuracy": 0.5769230769230769,
+    "market_accuracy": 0.5846153846153846,
     "disagree_over_5pts": {
-      "n": 54,
-      "model_side_won": 0.4444444444444444,
-      "model_said": 0.5525448518518519,
-      "market_said": 0.4651851851851852
+      "n": 55,
+      "model_side_won": 0.45454545454545453,
+      "model_said": 0.5532743454545455,
+      "market_said": 0.46554545454545454
     },
     "verdict": "too few games to say"
   },
   "pending_or_ungradable": 0,
   "policy": "Delivered primary recommendation only; last pregame publication per event, including NO BET. Not actual trades. No automatic calibration promotion.",
-  "generated_at": "2026-12-04T19:54:46.966028+00:00",
-  "records": 299
+  "generated_at": "2026-12-05T19:30:51.252138+00:00",
+  "records": 303
 }
