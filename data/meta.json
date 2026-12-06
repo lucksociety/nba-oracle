@@ -1,8 +1,8 @@
 {
- "builtAt": "2026-12-06T16:41:30.208Z",
+ "builtAt": "2026-12-06T23:00:05.236Z",
  "currentSeason": 2027,
  "priorSeason": 2026,
- "currentGames": 329,
+ "currentGames": 330,
  "priorGames": 1231,
  "source": "ESPN public site API (scoreboard, summary boxscore, injuries); market fields stripped"
 }
