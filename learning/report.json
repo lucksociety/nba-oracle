@@ -42,9 +42,9 @@
     }
   },
   "forecast_policy": "Last pre-game freeze per event per model version. No retrospectively generated forecast is graded.",
-  "forecasts": 1232,
-  "generated_at": "2026-12-05T19:30:48.945211+00:00",
-  "last_successful_refresh": "2026-12-05T18:55:06+00:00",
+  "forecasts": 1243,
+  "generated_at": "2026-12-06T19:30:31.301627+00:00",
+  "last_successful_refresh": "2026-12-06T16:41:45+00:00",
   "project": "nba-oracle",
   "settled_by_version": {
     "NBA ORACLE V1.2 (web build 1.2.1)": {
@@ -121,17 +121,17 @@
       "winner_accuracy": 0.6
     },
     "NBA ORACLE V1.3.6 (regulation tempo totals)": {
-      "brier_multiclass_sum": 0.46951706741384863,
-      "log_loss": 0.6604058325417795,
-      "margin_mae": 10.097652753623187,
-      "n": 69,
-      "rotation_baseline_misallocated_minutes_per_team": 39.84597269431761,
-      "rotation_misallocated_minutes_per_team": 36.19994076758591,
-      "rotation_teams": 137,
-      "score_mae_per_team": 9.075040144927536,
-      "score_n": 69,
-      "total_mae": 14.853557971014494,
-      "winner_accuracy": 0.5797101449275363
+      "brier_multiclass_sum": 0.47337992101220655,
+      "log_loss": 0.6644289936509713,
+      "margin_mae": 10.252621126760562,
+      "n": 71,
+      "rotation_baseline_misallocated_minutes_per_team": 39.80628959562931,
+      "rotation_misallocated_minutes_per_team": 36.18816652172137,
+      "rotation_teams": 141,
+      "score_mae_per_team": 9.162660657276996,
+      "score_n": 71,
+      "total_mae": 15.121658779342724,
+      "winner_accuracy": 0.5774647887323944
     }
   },
   "warnings": []
