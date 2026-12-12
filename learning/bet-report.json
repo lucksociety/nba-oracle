@@ -688,12 +688,12 @@
     "NBA ORACLE V1.3.6 (regulation tempo totals) / participation-roster-quote-stress-v4 / spreads": {
       "by_direction": {
         "away": {
-          "n": 4,
+          "n": 5,
           "wins": 3,
-          "win_rate": 0.75,
-          "mean_probability": 0.5683341666666667,
-          "brier": 0.19891216065833334,
-          "flat_cost_roi": 0.3738185315548781,
+          "win_rate": 0.6,
+          "mean_probability": 0.5938006666666666,
+          "brier": 0.2559201507488889,
+          "flat_cost_roi": 0.09905482524390248,
           "calibration_proposal": {
             "status": "insufficient_forward_sample",
             "minimum_games": 500,
@@ -701,12 +701,12 @@
           }
         },
         "home": {
-          "n": 13,
-          "wins": 5,
-          "win_rate": 0.38461538461538464,
-          "mean_probability": 0.6323792307692307,
-          "brier": 0.3246982142811966,
-          "flat_cost_roi": -0.31159450087018664,
+          "n": 14,
+          "wins": 6,
+          "win_rate": 0.42857142857142855,
+          "mean_probability": 0.6385338095238096,
+          "brier": 0.3071639029190476,
+          "flat_cost_roi": -0.2558870225786133,
           "calibration_proposal": {
             "status": "insufficient_forward_sample",
             "minimum_games": 500,
@@ -714,13 +714,13 @@
           }
         }
       },
-      "n": 17,
-      "wins": 8,
-      "win_rate": 0.47058823529411764,
-      "mean_probability": 0.6173098039215686,
-      "brier": 0.29510149578169936,
-      "log_loss": 0.7947000832548874,
-      "flat_cost_roi": -0.15032084618193609,
+      "n": 19,
+      "wins": 9,
+      "win_rate": 0.47368421052631576,
+      "mean_probability": 0.6267619298245614,
+      "brier": 0.2936787049795322,
+      "log_loss": 0.791055914044068,
+      "flat_cost_roi": -0.16248127315163544,
       "reliability": [
         {
           "lower_exclusive": 0.5,
@@ -732,16 +732,16 @@
         {
           "lower_exclusive": 0.6,
           "upper_inclusive": 0.7,
-          "n": 5,
-          "mean_probability": 0.6359853333333333,
-          "win_rate": 0.6
+          "n": 6,
+          "mean_probability": 0.6459322222222222,
+          "win_rate": 0.5
         },
         {
           "lower_exclusive": 0.7,
           "upper_inclusive": 0.8,
-          "n": 4,
-          "mean_probability": 0.7440116666666667,
-          "win_rate": 0.25
+          "n": 5,
+          "mean_probability": 0.738918,
+          "win_rate": 0.4
         }
       ],
       "calibration_status": "monitor_only_no_automatic_probability_changes",
@@ -754,12 +754,12 @@
     "NBA ORACLE V1.3.6 (regulation tempo totals) / participation-roster-quote-stress-v4 / totals": {
       "by_direction": {
         "over": {
-          "n": 9,
-          "wins": 5,
-          "win_rate": 0.5555555555555556,
-          "mean_probability": 0.6529229629629629,
-          "brier": 0.24619240217530863,
-          "flat_cost_roi": -0.1093133728138192,
+          "n": 10,
+          "wins": 6,
+          "win_rate": 0.6,
+          "mean_probability": 0.65613,
+          "brier": 0.2314960819622222,
+          "flat_cost_roi": -0.044894805669961825,
           "calibration_proposal": {
             "status": "insufficient_forward_sample",
             "minimum_games": 500,
@@ -780,13 +780,13 @@
           }
         }
       },
-      "n": 21,
-      "wins": 11,
-      "win_rate": 0.5238095238095238,
-      "mean_probability": 0.6611753968253968,
-      "brier": 0.2578220775962963,
-      "log_loss": 0.7073496912630244,
-      "flat_cost_roi": -0.1672494826878646,
+      "n": 22,
+      "wins": 12,
+      "win_rate": 0.5454545454545454,
+      "mean_probability": 0.6622580303030303,
+      "brier": 0.25061331043484847,
+      "log_loss": 0.6923949858932218,
+      "flat_cost_roi": -0.13533485626456374,
       "reliability": [
         {
           "lower_exclusive": 0.5,
@@ -798,9 +798,9 @@
         {
           "lower_exclusive": 0.6,
           "upper_inclusive": 0.7,
-          "n": 7,
-          "mean_probability": 0.6420247619047619,
-          "win_rate": 0.5714285714285714
+          "n": 8,
+          "mean_probability": 0.6473958333333334,
+          "win_rate": 0.625
         },
         {
           "lower_exclusive": 0.7,
@@ -865,23 +865,23 @@
     }
   },
   "model_vs_market": {
-    "n": 154,
-    "model_log_loss": 0.6729897343972793,
-    "market_log_loss": 0.6638892153006899,
-    "log_loss_diff": 0.009100519096589385,
-    "log_loss_diff_se": 0.01151696361817158,
-    "model_accuracy": 0.5909090909090909,
-    "market_accuracy": 0.5974025974025974,
+    "n": 159,
+    "model_log_loss": 0.6809620184908174,
+    "market_log_loss": 0.6720353865022636,
+    "log_loss_diff": 0.008926631988553887,
+    "log_loss_diff_se": 0.011258110487848924,
+    "model_accuracy": 0.5786163522012578,
+    "market_accuracy": 0.5849056603773585,
     "disagree_over_5pts": {
-      "n": 65,
-      "model_side_won": 0.4153846153846154,
-      "model_said": 0.5414204923076923,
-      "market_said": 0.45176923076923076
+      "n": 66,
+      "model_side_won": 0.42424242424242425,
+      "model_said": 0.5405943181818181,
+      "market_said": 0.45151515151515154
     },
     "verdict": "too few games to say"
   },
-  "pending_or_ungradable": 2,
+  "pending_or_ungradable": 0,
   "policy": "Delivered primary recommendation only; last pregame publication per event, including NO BET. Not actual trades. No automatic calibration promotion.",
-  "generated_at": "2026-12-11T04:47:41.762395+00:00",
-  "records": 331
+  "generated_at": "2026-12-12T04:32:02.836253+00:00",
+  "records": 333
 }
